@@ -66,6 +66,8 @@ http://localhost:6185
 - 初始密码：看 AstrBot 启动日志里的 `Initial password`
 - 首次登录后先改密码
 
+> 首次启动如果 `data/dist` 不存在，AstrBot 会自动下载匹配版本的 WebUI 资源（需要网络）。
+
 桥接插件已经放在：
 
 ```text
