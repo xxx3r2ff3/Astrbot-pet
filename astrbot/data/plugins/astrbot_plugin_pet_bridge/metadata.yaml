@@ -1,0 +1,5 @@
+name: astrbot_plugin_pet_bridge
+author: PC2005-cloud
+version: "1.0.0"
+desc: 把 AstrBot 的最终 AI 回复投喂到 dsh-pet 桌宠气泡；桌宠只负责显示，不跑模型。
+display_name: 桌宠气泡桥接

@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local runtime data and secrets
+astrbot/data/*
+!astrbot/data/plugins/
+astrbot/data/plugins/*
+!astrbot/data/plugins/astrbot_plugin_pet_bridge/
+astrbot/.venv/
+astrbot/data/cmd_config.json
+
+# Pet local install/build
+pet/dsh-pet/node_modules/
+pet/dsh-pet/lib/
+pet/dsh-pet/dist-app/
+pet/dsh-pet/package-lock.json
+pet/dsh-pet/runtime/electron-helper/shared-core.js
+
+# Local notes
+*.local
