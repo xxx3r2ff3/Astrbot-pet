@@ -285,3 +285,5 @@ API Key 无效或没有 `chat` scope。回 AstrBot WebUI 重新创建。
 - dsh-pet：<https://github.com/PC2005-cloud/dsh-pet>，MIT（见 `pet/LICENSE`）
 
 本仓库是二者的整合改装版，不是任一上游的官方发布。二次分发请同时遵守 AGPL-3.0-or-later 与 MIT。
+
+> 本仓库是源码打包快照，不包含两个上游仓库的 Git 历史；跟进上游更新时请从各自仓库拉取后手动合并。
